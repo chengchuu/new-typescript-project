@@ -1,0 +1,5 @@
+guides/** linguist-detectable=false
+scripts/** linguist-detectable=false
+site/** linguist-detectable=false
+/eslint.config.js linguist-detectable=false
+/webpack.config.js linguist-detectable=false
